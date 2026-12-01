@@ -11,8 +11,6 @@ on:
       - '!.github/**'
       - '!AGENTS.md'
       - '.github/workflows/dnscrypt-proxy.yml'
-  schedule:
-    - cron: '53 2 * * *'
   workflow_dispatch:
 
 permissions:
